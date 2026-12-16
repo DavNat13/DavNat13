@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/u-chile/banner.svg" width="100%" alt="DavNat13: construyo apps y páginas gratis, sin barreras de pago">
+<img src="assets/u-chile/banner.svg" width="100%" alt="DavNat13: creo soluciones a medida con diseño propio y ayuda de IA">
 
 <br>
 
@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="assets/u-chile/sobre.svg" width="100%" alt="Me gusta resolver problemas con software gratis, con diseño propio y ayuda de IA">
+<img src="assets/u-chile/sobre.svg" width="100%" alt="Resuelvo problemas con software a medida, con diseño propio y ayuda de IA">
 
 <br><br>
 
