@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/azul-rojo/banner.svg" width="100%" alt="DavNat13: creo soluciones a medida con diseño propio y ayuda de IA">
+<img src="assets/azul-rojo/banner-v3.svg" width="100%" alt="David Nahuelcar Tecas, estudiante de Ingeniería en Informática y Telecomunicaciones">
 
 <br>
 
