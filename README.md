@@ -42,7 +42,7 @@
 
 <img src="assets/u-chile/proyecto-wishlist.svg" width="100%" alt="Wishlist-D, lista de deseos que sigue precios">
 <br>
-<img src="assets/u-chile/btn-privado.svg" width="260" alt="Wishlist-D es un repositorio privado">
+<a href="https://github.com/DavNat13/Wishlist-D"><img src="assets/u-chile/btn-codigo.svg" width="200" alt="Ver código de Wishlist-D"></a>
 
 <br><br>
 
