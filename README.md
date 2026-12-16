@@ -1,67 +1,67 @@
 <div align="center">
 
-<img src="assets/u-chile/banner.svg" width="100%" alt="DavNat13: creo soluciones a medida con diseño propio y ayuda de IA">
+<img src="assets/azul-rojo/banner.svg" width="100%" alt="DavNat13: creo soluciones a medida con diseño propio y ayuda de IA">
 
 <br>
 
-<img src="assets/u-chile/titulo-sobre.svg" width="100%" alt="Sobre mí">
+<img src="assets/azul-rojo/titulo-sobre.svg" width="100%" alt="Sobre mí">
 
 <br>
 
-<img src="assets/u-chile/sobre.svg" width="100%" alt="Resuelvo problemas con software a medida, con diseño propio y ayuda de IA">
+<img src="assets/azul-rojo/sobre.svg" width="100%" alt="Resuelvo problemas con software a medida, con diseño propio y ayuda de IA">
 
 <br><br>
 
-<img src="assets/u-chile/titulo-proyectos.svg" width="100%" alt="Proyectos destacados">
+<img src="assets/azul-rojo/titulo-proyectos.svg" width="100%" alt="Proyectos destacados">
 
 <br><br>
 
-<img src="assets/u-chile/proyecto-abitus.svg" width="100%" alt="Abitus-D, app Android para entrenar, offline y gratis">
+<img src="assets/azul-rojo/proyecto-abitus.svg" width="100%" alt="Abitus-D, app Android para entrenar, offline y gratis">
 <br>
-<a href="https://abitus-d.vercel.app"><img src="assets/u-chile/btn-vivo.svg" width="200" alt="Ver Abitus-D en vivo"></a>&nbsp;&nbsp;<a href="https://github.com/DavNat13/Abitus-D"><img src="assets/u-chile/btn-codigo.svg" width="200" alt="Ver código de Abitus-D"></a>
+<a href="https://abitus-d.vercel.app"><img src="assets/azul-rojo/btn-vivo.svg" width="200" alt="Ver Abitus-D en vivo"></a>&nbsp;&nbsp;<a href="https://github.com/DavNat13/Abitus-D"><img src="assets/azul-rojo/btn-codigo.svg" width="200" alt="Ver código de Abitus-D"></a>
 
 <br><br>
 
-<img src="assets/u-chile/proyecto-sempi.svg" width="100%" alt="Sempi-Encuesta, encuesta con voz y texto para un proyecto de título">
+<img src="assets/azul-rojo/proyecto-sempi.svg" width="100%" alt="Sempi-Encuesta, encuesta con voz y texto para un proyecto de título">
 <br>
-<a href="https://sempiencuesta-iota.vercel.app"><img src="assets/u-chile/btn-vivo.svg" width="200" alt="Ver Sempi-Encuesta en vivo"></a>&nbsp;&nbsp;<a href="https://github.com/DavNat13/Sempi-Encuesta"><img src="assets/u-chile/btn-codigo.svg" width="200" alt="Ver código de Sempi-Encuesta"></a>
+<a href="https://sempiencuesta-iota.vercel.app"><img src="assets/azul-rojo/btn-vivo.svg" width="200" alt="Ver Sempi-Encuesta en vivo"></a>&nbsp;&nbsp;<a href="https://github.com/DavNat13/Sempi-Encuesta"><img src="assets/azul-rojo/btn-codigo.svg" width="200" alt="Ver código de Sempi-Encuesta"></a>
 
 <br><br>
 
-<img src="assets/u-chile/proyecto-hazmat.svg" width="100%" alt="Asistente HAZMAT, agente de IA para materiales peligrosos">
+<img src="assets/azul-rojo/proyecto-hazmat.svg" width="100%" alt="Asistente HAZMAT, agente de IA para materiales peligrosos">
 <br>
-<a href="https://github.com/DavNat13/Asistente-Tactico-HAZMAT"><img src="assets/u-chile/btn-codigo.svg" width="200" alt="Ver código de Asistente HAZMAT"></a>
+<a href="https://github.com/DavNat13/Asistente-Tactico-HAZMAT"><img src="assets/azul-rojo/btn-codigo.svg" width="200" alt="Ver código de Asistente HAZMAT"></a>
 
 <br><br>
 
-<img src="assets/u-chile/proyecto-running.svg" width="100%" alt="Grupo Running, calendario de carreras con votación para mi grupo">
+<img src="assets/azul-rojo/proyecto-running.svg" width="100%" alt="Grupo Running, calendario de carreras con votación para mi grupo">
 <br>
-<a href="https://grupo-running.vercel.app"><img src="assets/u-chile/btn-vivo.svg" width="200" alt="Ver Grupo Running en vivo"></a>&nbsp;&nbsp;<a href="https://github.com/DavNat13/Grupo-Running"><img src="assets/u-chile/btn-codigo.svg" width="200" alt="Ver código de Grupo Running"></a>
+<a href="https://grupo-running.vercel.app"><img src="assets/azul-rojo/btn-vivo.svg" width="200" alt="Ver Grupo Running en vivo"></a>&nbsp;&nbsp;<a href="https://github.com/DavNat13/Grupo-Running"><img src="assets/azul-rojo/btn-codigo.svg" width="200" alt="Ver código de Grupo Running"></a>
 
 <br><br>
 
-<img src="assets/u-chile/proyecto-wishlist.svg" width="100%" alt="Wishlist-D, lista de deseos que sigue precios">
+<img src="assets/azul-rojo/proyecto-wishlist.svg" width="100%" alt="Wishlist-D, lista de deseos que sigue precios">
 <br>
-<a href="https://github.com/DavNat13/Wishlist-D"><img src="assets/u-chile/btn-codigo.svg" width="200" alt="Ver código de Wishlist-D"></a>
+<a href="https://github.com/DavNat13/Wishlist-D"><img src="assets/azul-rojo/btn-codigo.svg" width="200" alt="Ver código de Wishlist-D"></a>
 
 <br><br>
 
-<img src="assets/u-chile/titulo-stack.svg" width="100%" alt="Herramientas">
+<img src="assets/azul-rojo/titulo-stack.svg" width="100%" alt="Herramientas">
 
 <br><br>
 
-<img src="assets/u-chile/stack.svg" width="100%" alt="Tecnologías: Kotlin, TypeScript, React, Next.js, Node.js, PostgreSQL, Supabase y más">
+<img src="assets/azul-rojo/stack.svg" width="100%" alt="Tecnologías: Kotlin, TypeScript, React, Next.js, Node.js, PostgreSQL, Supabase y más">
 
 <br><br>
 
-<img src="assets/u-chile/titulo-trabajo.svg" width="100%" alt="Cómo trabajo">
+<img src="assets/azul-rojo/titulo-trabajo.svg" width="100%" alt="Cómo trabajo">
 
 <br><br>
 
-<img src="assets/u-chile/trabajo.svg" width="100%" alt="Yo defino, diseño y documento; Claude Code y OpenCode programan bajo mi dirección">
+<img src="assets/azul-rojo/trabajo.svg" width="100%" alt="Yo defino, diseño y documento; Claude Code y OpenCode programan bajo mi dirección">
 
 <br><br>
 
-<a href="https://github.com/DavNat13?tab=repositories"><img src="assets/u-chile/btn-mas.svg" width="360" alt="Ver todos mis repositorios"></a>
+<a href="https://github.com/DavNat13?tab=repositories"><img src="assets/azul-rojo/btn-mas.svg" width="360" alt="Ver todos mis repositorios"></a>
 
 </div>
