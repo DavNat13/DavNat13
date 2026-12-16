@@ -4,7 +4,7 @@
 
 <br>
 
-<img src="assets/u-chile/titulo-sobre.svg" alt="Sobre mí">
+<img src="assets/u-chile/titulo-sobre.svg" width="100%" alt="Sobre mí">
 
 <br>
 
@@ -12,7 +12,7 @@
 
 <br><br>
 
-<img src="assets/u-chile/titulo-proyectos.svg" alt="Proyectos destacados">
+<img src="assets/u-chile/titulo-proyectos.svg" width="100%" alt="Proyectos destacados">
 
 <br><br>
 
@@ -46,7 +46,7 @@
 
 <br><br>
 
-<img src="assets/u-chile/titulo-stack.svg" alt="Herramientas">
+<img src="assets/u-chile/titulo-stack.svg" width="100%" alt="Herramientas">
 
 <br><br>
 
@@ -54,7 +54,7 @@
 
 <br><br>
 
-<img src="assets/u-chile/titulo-trabajo.svg" alt="Cómo trabajo">
+<img src="assets/u-chile/titulo-trabajo.svg" width="100%" alt="Cómo trabajo">
 
 <br><br>
 
