@@ -8,33 +8,23 @@
 
 <br><br>
 
-<table>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/-Abitus--D-071B52?style=for-the-badge&labelColor=071B52" alt="Abitus-D"></td>
-    <td align="center"><a href="https://drive.google.com/drive/folders/1YO_5CBL6BvzWoZrG4pZDd3CTt3oJlErd"><img src="https://img.shields.io/badge/-Ver%20en%20vivo-D7202E?style=for-the-badge&labelColor=D7202E" alt="Ver Abitus-D en vivo"></a></td>
-    <td align="center"><a href="https://github.com/DavNat13/Abitus-D"><img src="https://img.shields.io/badge/-C%C3%B3digo-0E2F8C?style=for-the-badge&labelColor=0E2F8C" alt="Código de Abitus-D"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/-Sempi--Encuesta-071B52?style=for-the-badge&labelColor=071B52" alt="Sempi-Encuesta"></td>
-    <td align="center"><a href="https://sempiencuesta-iota.vercel.app"><img src="https://img.shields.io/badge/-Ver%20en%20vivo-D7202E?style=for-the-badge&labelColor=D7202E" alt="Ver Sempi-Encuesta en vivo"></a></td>
-    <td align="center"><a href="https://github.com/DavNat13/Sempi-Encuesta"><img src="https://img.shields.io/badge/-C%C3%B3digo-0E2F8C?style=for-the-badge&labelColor=0E2F8C" alt="Código de Sempi-Encuesta"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/-Asistente%20HAZMAT-071B52?style=for-the-badge&labelColor=071B52" alt="Asistente HAZMAT"></td>
-    <td align="center"><img src="https://img.shields.io/badge/-Sin%20demo-FFFFFF?style=for-the-badge&labelColor=FFFFFF&logoColor=071B52" alt="Sin demo en vivo"></td>
-    <td align="center"><a href="https://github.com/DavNat13/Asistente-Tactico-HAZMAT"><img src="https://img.shields.io/badge/-C%C3%B3digo-0E2F8C?style=for-the-badge&labelColor=0E2F8C" alt="Código de Asistente HAZMAT"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/-Grupo%20Running-071B52?style=for-the-badge&labelColor=071B52" alt="Grupo Running"></td>
-    <td align="center"><a href="https://grupo-running.vercel.app"><img src="https://img.shields.io/badge/-Ver%20en%20vivo-D7202E?style=for-the-badge&labelColor=D7202E" alt="Ver Grupo Running en vivo"></a></td>
-    <td align="center"><a href="https://github.com/DavNat13/Grupo-Running"><img src="https://img.shields.io/badge/-C%C3%B3digo-0E2F8C?style=for-the-badge&labelColor=0E2F8C" alt="Código de Grupo Running"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/-Wishlist--D-071B52?style=for-the-badge&labelColor=071B52" alt="Wishlist-D"></td>
-    <td align="center"><img src="https://img.shields.io/badge/-Sin%20demo-FFFFFF?style=for-the-badge&labelColor=FFFFFF&logoColor=071B52" alt="Sin demo en vivo"></td>
-    <td align="center"><a href="https://github.com/DavNat13/Wishlist-D"><img src="https://img.shields.io/badge/-C%C3%B3digo-0E2F8C?style=for-the-badge&labelColor=0E2F8C" alt="Código de Wishlist-D"></a></td>
-  </tr>
-</table>
+<a href="https://drive.google.com/drive/folders/1YO_5CBL6BvzWoZrG4pZDd3CTt3oJlErd"><img src="https://img.shields.io/badge/-Abitus--D-071B52?style=for-the-badge&labelColor=071B52" alt="Abitus-D: ver en Drive"></a>&nbsp;<a href="https://drive.google.com/drive/folders/1YO_5CBL6BvzWoZrG4pZDd3CTt3oJlErd"><img src="https://img.shields.io/badge/-Ver%20en%20vivo-D7202E?style=for-the-badge&labelColor=D7202E" alt="Ver Abitus-D en vivo"></a>&nbsp;<a href="https://github.com/DavNat13/Abitus-D"><img src="https://img.shields.io/badge/-C%C3%B3digo-0E2F8C?style=for-the-badge&labelColor=0E2F8C" alt="Código de Abitus-D"></a>
+
+<br><br>
+
+<a href="https://sempiencuesta-iota.vercel.app"><img src="https://img.shields.io/badge/-Sempi--Encuesta-071B52?style=for-the-badge&labelColor=071B52" alt="Sempi-Encuesta"></a>&nbsp;<a href="https://sempiencuesta-iota.vercel.app"><img src="https://img.shields.io/badge/-Ver%20en%20vivo-D7202E?style=for-the-badge&labelColor=D7202E" alt="Ver Sempi-Encuesta en vivo"></a>&nbsp;<a href="https://github.com/DavNat13/Sempi-Encuesta"><img src="https://img.shields.io/badge/-C%C3%B3digo-0E2F8C?style=for-the-badge&labelColor=0E2F8C" alt="Código de Sempi-Encuesta"></a>
+
+<br><br>
+
+<a href="https://github.com/DavNat13/Asistente-Tactico-HAZMAT"><img src="https://img.shields.io/badge/-Asistente%20HAZMAT-071B52?style=for-the-badge&labelColor=071B52" alt="Asistente HAZMAT"></a>&nbsp;<a href="https://github.com/DavNat13/Asistente-Tactico-HAZMAT"><img src="https://img.shields.io/badge/-C%C3%B3digo-0E2F8C?style=for-the-badge&labelColor=0E2F8C" alt="Código de Asistente HAZMAT"></a>
+
+<br><br>
+
+<a href="https://grupo-running.vercel.app"><img src="https://img.shields.io/badge/-Grupo%20Running-071B52?style=for-the-badge&labelColor=071B52" alt="Grupo Running"></a>&nbsp;<a href="https://grupo-running.vercel.app"><img src="https://img.shields.io/badge/-Ver%20en%20vivo-D7202E?style=for-the-badge&labelColor=D7202E" alt="Ver Grupo Running en vivo"></a>&nbsp;<a href="https://github.com/DavNat13/Grupo-Running"><img src="https://img.shields.io/badge/-C%C3%B3digo-0E2F8C?style=for-the-badge&labelColor=0E2F8C" alt="Código de Grupo Running"></a>
+
+<br><br>
+
+<a href="https://github.com/DavNat13/Wishlist-D"><img src="https://img.shields.io/badge/-Wishlist--D-071B52?style=for-the-badge&labelColor=071B52" alt="Wishlist-D"></a>&nbsp;<a href="https://github.com/DavNat13/Wishlist-D"><img src="https://img.shields.io/badge/-C%C3%B3digo-0E2F8C?style=for-the-badge&labelColor=0E2F8C" alt="Código de Wishlist-D"></a>
 
 <br><br>
 
