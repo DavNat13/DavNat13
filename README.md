@@ -58,7 +58,7 @@
 
 <br><br>
 
-<img src="assets/u-chile/trabajo.svg" width="100%" alt="Desarrollo con Claude Code y OpenCode, con revisión propia">
+<img src="assets/u-chile/trabajo.svg" width="100%" alt="Yo defino, diseño y documento; Claude Code y OpenCode programan bajo mi dirección">
 
 <br><br>
 
